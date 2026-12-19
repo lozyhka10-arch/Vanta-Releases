@@ -1,0 +1,42 @@
+# Vanta
+
+**RU** | [EN](#english)
+
+Оверлей-утилита для **Dota 2** с автономным запуском из одного `Vanta.exe`, локальным хранением настроек/логов и проверкой обновлений через GitHub Releases.
+
+## Что умеет Vanta
+- **Меню и оверлей (до 240 Гц при взаимодействии):** настраиваемое меню с перетаскиванием, кастомными биндами, профилями героев и компактным HUD/индикаторами поверх игры
+- **Dota 2 GSI и бинды:** сервер Game State Integration, авто-генерация/установка пользовательских конфигов (`cfg`) и чтение биндов Dota 2
+- **Движок и ассистенты:** модули комбо, кастомных связок, добивания/таймингов, авто-утилит, эскейпа, иллюзий, прокачки скиллов, телеметрии и аналитики состояния матча
+- **Сканеры и память:** чтение состояния через память/оффсеты (`offsets.json`) и визуальные сканеры HUD/вьюпорта
+- **Автообновление и диагностика:** проверка релизов и открытие Issues/Releases в браузере, локальные `config.json`, `offsets.json`, `vanta.log` и `vanta_mem_diag.txt`[cite: 3, 5, 7, 8, 9, 10]
+
+## Установка и запуск
+1. Скачай актуальный `Vanta.exe` со вкладки [Releases](https://github.com/lozyhka10-arch/Vanta-Releases/releases)
+2. Положи `Vanta.exe` в **отдельную папку** (не на рабочий стол), чтобы конфиги, оффсеты и логи не засоряли экран
+3. Запусти `Vanta.exe` (при первом запуске Windows SmartScreen может запросить подтверждение для неподписанного бинарника)
+
+## Баги и идеи
+- Сообщить о проблеме или предложить улучшение: [GitHub Issues](https://github.com/lozyhka10-arch/Vanta-Releases/issues/new)
+- При репорте прикладывай `vanta.log` (и при необходимости `vanta_mem_diag.txt`)
+
+
+# Vanta (English)
+
+Overlay utility for **Dota 2** distributed as a standalone `Vanta.exe` with local config/log storage and GitHub Releases update checks.
+
+## Features
+- **Menu & Overlay (up to 240 Hz while interacting):** draggable UI, keybind capture, hero profiles, and compact in-game HUD/indicators
+- **Dota 2 GSI & Binds:** Game State Integration server, config (`cfg`) installation helpers, and Dota 2 bind reader
+- **Gameplay Engines:** combo & custom combo engines, last-hit tuning, auto-utility, escape, illusion handling, skill-upgrade helpers, and telemetry
+- **Memory & Vision:** offset-driven inspection (`offsets.json`) alongside HUD and viewport scanners
+- **Updates & Diagnostics:** GitHub Releases checks, browser fallbacks for Releases/Issues, and local `config.json`, `offsets.json`, `vanta.log`, and `vanta_mem_diag.txt`
+
+## Install & Run
+1. Download the latest `Vanta.exe` from [Releases](https://github.com/lozyhka10-arch/Vanta-Releases/releases)
+2. Place `Vanta.exe` in its **own dedicated folder** (not directly on the Desktop) to keep generated files grouped
+3. Run `Vanta.exe` (Windows SmartScreen may prompt on first run for an unsigned executable)
+
+## Bugs & Ideas
+- Report issues or feature requests via [GitHub Issues](https://github.com/lozyhka10-arch/Vanta-Releases/issues/new)
+- Include `vanta.log` (and `vanta_mem_diag.txt` if relevant) when filing a report
